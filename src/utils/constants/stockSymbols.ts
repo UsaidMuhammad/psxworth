@@ -3320,6 +3320,14 @@ export const STOCKS_INFO = [
     isGEM: false,
   },
   {
+    symbol: "SLM",
+    name: "Service Long March Tyres Limited",
+    sectorName: "AUTOMOBILE PARTS & ACCESSORIES",
+    isETF: false,
+    isDebt: false,
+    isGEM: false,
+  },
+  {
     symbol: "SMCPL",
     name: "Safe Mix Concrete Limited",
     sectorName: "CEMENT",
